@@ -1,0 +1,38 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #55ffa1;
+}
+
+.App {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.card 
+.card {
+  background: white;
+  border-left: 6px solid transparent;
+  border-radius: 12px;
+  padding: 20px;
+    margin-bottom: 24px;
+}
+
+.card button {
+  .card button {
+    width: fit-content;
+    align-self: center;
+  }
+}
+.protein {
+  border-left: 6px solid #22c55e;
+}
+
+.water {
+  border-left: 6px solid #3b82f6;
+}
+
+.steps {
+  border-left: 6px solid #f97316;
+}
